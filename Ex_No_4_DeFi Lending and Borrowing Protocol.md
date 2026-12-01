@@ -84,6 +84,17 @@ If collateral < 150% of borrowed amount, liquidators can seize the collateral.
 
 
 
+<img width="1917" height="1190" alt="Screenshot 2026-11-26 085734" src="https://github.com/user-attachments/assets/8463eafa-7d54-480e-80a5-9d639a98154b" />
+
+
+
+
+<img width="1917" height="1198" alt="Screenshot 2026-11-26 085748" src="https://github.com/user-attachments/assets/ad9559d1-278b-4bf7-8894-5ae38580fc54" />
+
+
+
+
+
 # High-Level Overview:
 Teaches key DeFi concepts: lending, borrowing, collateral, liquidation.
 
